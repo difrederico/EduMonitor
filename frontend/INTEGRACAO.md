@@ -1,12 +1,12 @@
-# 🔗 Guia de Integração Frontend-Backend EduMonitor
+#  Guia de Integração Frontend-Backend EduMonitor
 
-## 📋 Visão Geral
+##  Visão Geral
 
 Este documento explica como o frontend Streamlit se integra com o backend Flask.
 
 ---
 
-## 🏗️ Arquitetura da Integração
+##  Arquitetura da Integração
 
 ```
 ┌─────────────────────────────────────────┐
@@ -35,7 +35,7 @@ Este documento explica como o frontend Streamlit se integra com o backend Flask.
 
 ---
 
-## ⚙️ Configuração
+##  Configuração
 
 ### 1. Iniciar o Backend
 
@@ -80,7 +80,7 @@ O frontend estará disponível em: **http://localhost:8501**
 
 ---
 
-## 🔐 Autenticação
+##  Autenticação
 
 ### Sistema JWT
 
@@ -121,7 +121,7 @@ st.session_state['usuario_logado'] = response['data']['user']
 
 ---
 
-## 📡 Endpoints Disponíveis
+##  Endpoints Disponíveis
 
 ### Autenticação
 - **POST** `/api/auth/register` - Registrar usuário
@@ -146,7 +146,7 @@ st.session_state['usuario_logado'] = response['data']['user']
 
 ---
 
-## 🛠️ Módulos de Integração
+##  Módulos de Integração
 
 ### `utils/api_client.py`
 
@@ -194,7 +194,7 @@ salvar_resposta(
 
 ---
 
-## 🔄 Modo Híbrido (API + Local)
+##  Modo Híbrido (API + Local)
 
 O sistema funciona em **modo híbrido**:
 
@@ -203,20 +203,20 @@ O sistema funciona em **modo híbrido**:
 
 ### Vantagens
 
-- ✅ Funciona offline (desenvolvimento)
-- ✅ Transição suave entre modos
-- ✅ Melhor experiência do usuário
-- ✅ Facilita testes
+-  Funciona offline (desenvolvimento)
+-  Transição suave entre modos
+-  Melhor experiência do usuário
+-  Facilita testes
 
 ### Indicador de Status
 
 No sidebar, há um indicador visual:
-- 🟢 **API Conectada**: Usando backend
-- 🟡 **Modo Offline**: Usando dados locais
+-  **API Conectada**: Usando backend
+-  **Modo Offline**: Usando dados locais
 
 ---
 
-## 👥 Contas de Teste
+##  Contas de Teste
 
 ### Backend (banco MongoDB)
 
@@ -242,7 +242,7 @@ No sidebar, há um indicador visual:
 
 ---
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### Erro: "Não foi possível conectar ao servidor"
 
@@ -285,7 +285,7 @@ taskkill /PID <PID> /F
 
 ---
 
-## 📊 Fluxo de Dados
+##  Fluxo de Dados
 
 ### Exemplo: Completar uma atividade
 
@@ -311,7 +311,7 @@ taskkill /PID <PID> /F
 
 ---
 
-## 🚀 Próximos Passos
+##  Próximos Passos
 
 - [ ] Implementar cache de requisições
 - [ ] Adicionar retry automático em falhas
@@ -322,7 +322,7 @@ taskkill /PID <PID> /F
 
 ---
 
-## 📚 Referências
+##  Referências
 
 - **Backend**: `backend`
 - **Frontend**: `frontend`
@@ -331,4 +331,4 @@ taskkill /PID <PID> /F
 
 ---
 
-**Desenvolvido com ❤️ para o projeto EduMonitor**
+**Desenvolvido com  para o projeto EduMonitor**

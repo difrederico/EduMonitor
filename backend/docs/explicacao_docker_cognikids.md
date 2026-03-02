@@ -1,7 +1,7 @@
 # Por que usar Docker no Projeto EduMonitor?
 ## Explicação Completa e Benefícios
 
-### 🤔 O que é Docker? (Explicação Simples)
+###  O que é Docker? (Explicação Simples)
 
 Imagine que você criou um programa incrível no seu computador. Ele funciona perfeitamente! Mas quando você tenta rodá-lo no computador de um colega, não funciona. Por quê?
 
@@ -14,7 +14,7 @@ Imagine que você criou um programa incrível no seu computador. Ele funciona pe
 
 ---
 
-### 📦 Analogia do Mundo Real
+###  Analogia do Mundo Real
 
 **Sem Docker:**
 - É como enviar uma receita de bolo para alguém
@@ -30,9 +30,9 @@ Imagine que você criou um programa incrível no seu computador. Ele funciona pe
 
 ---
 
-### 🎯 Problemas que Docker Resolve no EduMonitor
+###  Problemas que Docker Resolve no EduMonitor
 
-#### **1. "Funciona na Minha Máquina" 🤷‍♂️**
+#### **1. "Funciona na Minha Máquina" ‍**
 **Problema:** 
 ```
 Desenvolvedor 1: "Meu código funciona perfeitamente!"
@@ -45,7 +45,7 @@ Professor: "Na minha máquina também não funciona..."
 Todo mundo roda o mesmo "pacote" → funciona igual para todos
 ```
 
-#### **2. Configuração Complexa 😵**
+#### **2. Configuração Complexa **
 **Problema:**
 ```
 Para rodar o EduMonitor, você precisa:
@@ -62,7 +62,7 @@ docker-compose up
 # Pronto! Tudo funcionando em 30 segundos
 ```
 
-#### **3. Conflitos de Versão 💥**
+#### **3. Conflitos de Versão **
 **Problema:**
 ```
 Seu computador tem Python 3.11
@@ -80,7 +80,7 @@ Zero conflitos
 
 ---
 
-### 🚀 Benefícios Específicos para o EduMonitor
+###  Benefícios Específicos para o EduMonitor
 
 #### **1. Desenvolvimento Mais Rápido**
 
@@ -98,7 +98,7 @@ Zero conflitos
 ```bash
 git clone projeto-edumonitor
 docker-compose up
-# Funcionando em 2 minutos! ✨
+# Funcionando em 2 minutos! 
 ```
 
 #### **2. Integração com Big Data**
@@ -127,7 +127,7 @@ services:
 
 ---
 
-### 💡 Benefícios Técnicos Detalhados
+###  Benefícios Técnicos Detalhados
 
 #### **1. Isolamento Completo**
 ```
@@ -137,7 +137,7 @@ services:
 │  MongoDB 4.4    │    │  PostgreSQL     │
 │  Flask 2.0      │    │  Django 4.0     │
 └─────────────────┘    └─────────────────┘
-     Não interferem entre si! ✅
+     Não interferem entre si! 
 ```
 
 #### **2. Escalabilidade Horizontal**
@@ -164,7 +164,7 @@ cp -r volumes/ backup/
 
 ---
 
-### 🔄 Fluxo de Desenvolvimento com Docker
+###  Fluxo de Desenvolvimento com Docker
 
 #### **Antes (Problemático):**
 ```
@@ -183,12 +183,12 @@ cp -r volumes/ backup/
 1. Clone do código
 2. docker-compose up
 3. Acessa localhost:5000
-4. Desenvolve feliz! 😊
+4. Desenvolve feliz! 
 ```
 
 ---
 
-### 🌟 Casos de Uso Reais no EduMonitor
+###  Casos de Uso Reais no EduMonitor
 
 #### **1. Demonstração para o Professor**
 ```bash
@@ -221,7 +221,7 @@ docker-compose up -d
 
 ---
 
-### 📊 Comparação: Com vs Sem Docker
+###  Comparação: Com vs Sem Docker
 
 | Aspecto | Sem Docker | Com Docker |
 |---------|------------|------------|
@@ -235,7 +235,7 @@ docker-compose up -d
 
 ---
 
-### 🛠️ Docker no EduMonitor: Arquitetura Atual
+###  Docker no EduMonitor: Arquitetura Atual
 
 ```
 ┌─────────────────────────────────────────────┐
@@ -254,7 +254,7 @@ docker-compose up -d
 
 ---
 
-### 🚀 Evolução Futura com Big Data + BI
+###  Evolução Futura com Big Data + BI
 
 ```yaml
 # docker-compose.yml futuro
@@ -274,40 +274,40 @@ services:
 ```bash
 docker-compose up
 # API + Banco + Big Data + BI + Monitoramento
-# Tudo funcionando junto! 🎯
+# Tudo funcionando junto! 
 ```
 
 ---
 
-### 💰 Custo-Benefício
+###  Custo-Benefício
 
 #### **Investimento:**
-- ⏱️ 2-3 horas para entender Docker
-- 📚 Configuração inicial dos arquivos
+- ⏱ 2-3 horas para entender Docker
+-  Configuração inicial dos arquivos
 
 #### **Retorno:**
-- ✅ Economia de 80% no tempo de setup
-- ✅ Zero problemas de "funciona na minha máquina"
-- ✅ Deploy automatizado
-- ✅ Ambiente de produção idêntico ao desenvolvimento
-- ✅ Escalabilidade automática
-- ✅ Backup e recovery simplificado
+-  Economia de 80% no tempo de setup
+-  Zero problemas de "funciona na minha máquina"
+-  Deploy automatizado
+-  Ambiente de produção idêntico ao desenvolvimento
+-  Escalabilidade automática
+-  Backup e recovery simplificado
 
 **ROI: 1000%+ em produtividade!**
 
 ---
 
-### 🎓 Aprendizado Profissional
+###  Aprendizado Profissional
 
 Docker é **ESSENCIAL** no mercado:
-- 🏢 Usado em 85% das empresas de tecnologia
-- 💼 Habilidade valorizada no mercado
-- 🚀 Base para Kubernetes, Cloud, DevOps
-- 📈 Diferencial competitivo no currículo
+-  Usado em 85% das empresas de tecnologia
+-  Habilidade valorizada no mercado
+-  Base para Kubernetes, Cloud, DevOps
+-  Diferencial competitivo no currículo
 
 ---
 
-### 🔧 Comandos Docker Essenciais para o EduMonitor
+###  Comandos Docker Essenciais para o EduMonitor
 
 ```bash
 # Subir todo o sistema
@@ -334,7 +334,7 @@ docker-compose down -v
 
 ---
 
-### ⚠️ Mitos vs Realidade
+###  Mitos vs Realidade
 
 | Mito | Realidade |
 |------|-----------|
@@ -345,7 +345,7 @@ docker-compose down -v
 
 ---
 
-### 🎯 Conclusão: Por que Docker é FUNDAMENTAL?
+###  Conclusão: Por que Docker é FUNDAMENTAL?
 
 #### **Para o Projeto EduMonitor:**
 1. **Demonstrações perfeitas** para professores
@@ -362,14 +362,14 @@ docker-compose down -v
 
 ---
 
-### 📋 Próximos Passos
+###  Próximos Passos
 
-1. **Entender** os conceitos (✅ feito!)
+1. **Entender** os conceitos ( feito!)
 2. **Testar** os comandos básicos
 3. **Expandir** para Big Data + BI
 4. **Dominar** para uso profissional
 
-**Docker transformará sua forma de desenvolver! 🚀**
+**Docker transformará sua forma de desenvolver! **
 
 ---
 

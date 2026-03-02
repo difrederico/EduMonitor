@@ -1,6 +1,6 @@
-# 🚀 Guia Rápido de Início - EduMonitor
+#  Guia Rápido de Início - EduMonitor
 
-## ⚡ Início Rápido (2 minutos)
+##  Guia de Inicialização (2 minutos)
 
 ### 1. Inicie o Backend
 ```powershell
@@ -24,16 +24,16 @@ Use uma das contas de teste:
 - **Email**: `ana.sofia@aluno.dev`
 - **Senha**: `senha123`
 
-### 4. Pronto! 🎉
+### 4. Pronto! 
 
 Agora você pode:
-- ✅ Ver seu desempenho no Dashboard
-- ✅ Fazer atividades educativas
-- ✅ Visualizar relatórios personalizados
+-  Ver seu desempenho no Dashboard
+-  Fazer atividades educativas
+-  Visualizar relatórios personalizados
 
 ---
 
-## 🔧 Troubleshooting Rápido
+##  Troubleshooting Rápido
 
 ### Problema: Backend não inicia
 **Solução**: Verifique se o Docker está rodando e a porta 5001 está livre
@@ -46,7 +46,7 @@ Agora você pode:
 
 ---
 
-## 📚 Próximos Passos
+##  Próximos Passos
 
 1. Leia `INTEGRACAO.md` para detalhes técnicos
 2. Explore os módulos em `modules/`

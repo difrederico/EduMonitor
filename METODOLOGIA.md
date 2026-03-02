@@ -93,7 +93,7 @@ A escolha do protocolo **MQTT** foi baseada em três critérios objetivos:
 | **Modelo** | Pub/Sub (sem polling) | Request/Response | Pub/Sub com overhead |
 | **Economia de banda** | -93% vs HTTP | Baseline | -40% vs HTTP |
 | **Overhead de cabeçalho** | 2 bytes (mín.) | ~60 bytes | ~8 bytes |
-| **Adequação a IoT** | ✅ Otimizado | ❌ Pesado | ⚠️ Complexo |
+| **Adequação a IoT** |  Otimizado |  Pesado |  Complexo |
 
 **Broker Mosquitto**: Software livre, auditado pela comunidade, suporte nativo TLS, conformidade LGPD.
 
@@ -151,10 +151,10 @@ Os intervalos de **BPM**, **GSR** e **Movimento** foram calibrados com base em:
 ### 5.1 Algoritmo: Random Forest
 
 **Seleção**: Random Forest foi escolhido por:
-- ✅ Robustez a ruído fisiológico
-- ✅ Estabilidade em conjuntos desbalanceados
-- ✅ Captura de interações não-lineares entre variáveis
-- ✅ Desempenho consolidado em aplicações biomédicas (Zhou et al., 2023; Kim et al., 2022)
+-  Robustez a ruído fisiológico
+-  Estabilidade em conjuntos desbalanceados
+-  Captura de interações não-lineares entre variáveis
+-  Desempenho consolidado em aplicações biomédicas (Zhou et al., 2023; Kim et al., 2022)
 
 ### 5.2 Configuração de Hiperparâmetros
 
@@ -228,10 +228,10 @@ Condutância da Pele (GSR):    ~30%  ⭐⭐⭐⭐
 
 | Métrica | Valor | Status |
 |---------|-------|--------|
-| **Latência Média** | **50,27 ms** | ✅ Excelente |
-| **P95 (95º percentil)** | **119,03 ms** | ✅ Real-time |
-| **Requisito máximo** | 500 ms | ✅ 4x de margem |
-| **Taxa de perda** | 0% | ✅ 100% entregue |
+| **Latência Média** | **50,27 ms** |  Excelente |
+| **P95 (95º percentil)** | **119,03 ms** |  Real-time |
+| **Requisito máximo** | 500 ms |  4x de margem |
+| **Taxa de perda** | 0% |  100% entregue |
 
 ### 7.3 Significância para Sistemas Pervasivos
 
@@ -243,10 +243,10 @@ Latências inferiores a **500ms** são requeridas para que **intervenções peda
 
 ### 8.1 Conformidade Legal
 
-- ✅ **LGPD** (Lei nº 13.709/2018, Art. 11 — dados biométricos de menores)
-- ✅ **Resolução CNS nº 466/2012** (diretrizes bioéticas)
-- ✅ **Privacy by Design**: Minimização de dados, anonimização, controle de acesso baseado em função
-- ✅ **Security by Design**: TLS, proteção de dados em trânsito/repouso
+-  **LGPD** (Lei nº 13.709/2018, Art. 11 — dados biométricos de menores)
+-  **Resolução CNS nº 466/2012** (diretrizes bioéticas)
+-  **Privacy by Design**: Minimização de dados, anonimização, controle de acesso baseado em função
+-  **Security by Design**: TLS, proteção de dados em trânsito/repouso
 
 ### 8.2 Próximos Passos para Fase Real
 
@@ -260,20 +260,20 @@ Latências inferiores a **500ms** são requeridas para que **intervenções peda
 
 ### 9.1 Validade Ecológica
 
-- ⚠️ Dados são **sintéticos**, não reais
-- ⚠️ Simulação estocástica não captura **plenamente** a complexidade fenomenológica de crises em crianças neurodivergentes
-- ⚠️ **Degradação esperada** de performance em dados reais (Gulrajani & Lopez-Paz, 2021)
+-  Dados são **sintéticos**, não reais
+-  Simulação estocástica não captura **plenamente** a complexidade fenomenológica de crises em crianças neurodivergentes
+-  **Degradação esperada** de performance em dados reais (Gulrajani & Lopez-Paz, 2021)
 
 ### 9.2 Ausências Metodológicas
 
-- ❌ Sem **validação clínica**: Nenhum profissional de saúde mental avaliou pertinência dos alertas
-- ❌ Sem **testes de usabilidade**: Ergonomia do wearable e aceitação estudantil não validadas
-- ❌ **Definição operacional de crise** (limiares fisiológicos apenas), não clínica
+-  Sem **validação clínica**: Nenhum profissional de saúde mental avaliou pertinência dos alertas
+-  Sem **testes de usabilidade**: Ergonomia do wearable e aceitação estudantil não validadas
+-  **Definição operacional de crise** (limiares fisiológicos apenas), não clínica
 
 ### 9.3 Tamanho e Generalizabilidade
 
-- ⚠️ Dataset de 12.000 registros é adequado para PoC, mas requer **escala muito maior** para estudos reais (n > 100.000)
-- ⚠️ Sem teste em **diferentes faixas etárias**, comorbidades ou contextos culturais
+-  Dataset de 12.000 registros é adequado para PoC, mas requer **escala muito maior** para estudos reais (n > 100.000)
+-  Sem teste em **diferentes faixas etárias**, comorbidades ou contextos culturais
 
 ---
 
@@ -300,10 +300,10 @@ Latências inferiores a **500ms** são requeridas para que **intervenções peda
 
 O CogniKids representa uma **validação técnica preliminar** de um sistema pervasivo integrado para educação inclusiva. Embora limitado ao ambiente de simulação e sujeito a futuras validações empíricas, os resultados demonstram:
 
-✅ **Viabilidade arquitetural** de integração IoT + IA + pedagogia  
-✅ **Performance ML aceitável** (84% recall em detecção de crises)  
-✅ **Latência adequada** para operação em tempo real (50ms média)  
-✅ **Conformidade regulatória** (LGPD, CNS, Privacy-by-Design)  
+ **Viabilidade arquitetural** de integração IoT + IA + pedagogia  
+ **Performance ML aceitável** (84% recall em detecção de crises)  
+ **Latência adequada** para operação em tempo real (50ms média)  
+ **Conformidade regulatória** (LGPD, CNS, Privacy-by-Design)  
 
 O sistema preenche uma **lacuna científica crítica**: a ausência de ecossistemas que unam monitoramento fisiológico pervasivo, inteligência artificial em tempo real e suporte pedagógico imediato — três dimensões necessárias para educação inclusiva genuinamente tecnologicamente aumentada.
 

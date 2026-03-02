@@ -1,4 +1,4 @@
-# 📁 Scripts do EduMonitor Backend
+#  Scripts do EduMonitor Backend
 
 Scripts utilitários para manutenção, testes e demonstrações do sistema.
 
@@ -38,7 +38,7 @@ Scripts para popular o banco de dados com dados iniciais ou de teste.
 
 ---
 
-## 🔧 Utils (`/utils/`)
+##  Utils (`/utils/`)
 
 Utilitários para manutenção e operações do sistema.
 

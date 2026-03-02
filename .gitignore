@@ -117,3 +117,6 @@ coverage.xml
 *.pkl
 *.h5
 *.onnx
+
+# Arquivo anonimizado para edital
+EduMonitor_Anonimo.zip

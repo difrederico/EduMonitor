@@ -1,29 +1,29 @@
-# ✅ Integração Frontend-Backend Concluída!
+#  Integração Frontend-Backend Concluída!
 
-## 🎯 O que foi implementado:
+##  O que foi implementado:
 
-### ✅ Módulo de Integração (`utils/api_client.py`)
+###  Módulo de Integração (`utils/api_client.py`)
 - Cliente HTTP completo para comunicação com o backend Flask
 - Suporte a autenticação JWT
 - Tratamento de erros e timeout
 - Métodos para todos os endpoints principais:
-  - ✅ Login/Registro
-  - ✅ Perfil de alunos
-  - ✅ Notas e desempenho
-  - ✅ Desafios/Atividades
-  - ✅ Dados IoT
-  - ✅ Health check
+  -  Login/Registro
+  -  Perfil de alunos
+  -  Notas e desempenho
+  -  Desafios/Atividades
+  -  Dados IoT
+  -  Health check
 
-### ✅ Adaptações nos Módulos
+###  Adaptações nos Módulos
 - **login.py**: Agora usa API para autenticação
 - **helpers.py**: Modo híbrido (API + fallback local)
 - **app.py**: Indicador de status da API na sidebar
 
-### ✅ Modo Híbrido
-- 🟢 **API Conectada**: Usa backend Flask + MongoDB
-- 🟡 **Modo Offline**: Fallback para dados locais (JSON/CSV)
+###  Modo Híbrido
+-  **API Conectada**: Usa backend Flask + MongoDB
+-  **Modo Offline**: Fallback para dados locais (JSON/CSV)
 
-### ✅ Documentação
+###  Documentação
 - **INTEGRACAO.md**: Guia técnico completo
 - **QUICKSTART.md**: Guia de início rápido
 - **README.md**: Atualizado com informações de integração
@@ -31,7 +31,7 @@
 
 ---
 
-## 🚀 Como Usar:
+##  Como Usar:
 
 ### Opção 1: Com Backend (Recomendado)
 
@@ -62,7 +62,7 @@ Login com usuário local: `maria` / senha: `123`
 
 ---
 
-## 📊 Endpoints Integrados:
+##  Endpoints Integrados:
 
 | Endpoint | Método | Função |
 |----------|--------|--------|
@@ -78,7 +78,7 @@ Login com usuário local: `maria` / senha: `123`
 
 ---
 
-## 🔧 Configuração:
+##  Configuração:
 
 Veja `config.py` para personalizar:
 - URL da API (padrão: `http://localhost:5001/api`)
@@ -88,20 +88,20 @@ Veja `config.py` para personalizar:
 
 ---
 
-## 🎨 Recursos Visuais:
+##  Recursos Visuais:
 
 ### Indicador de Status na Sidebar
-- 🟢 **API Conectada**: Backend funcionando
-- 🟡 **Modo Offline**: Usando dados locais
+-  **API Conectada**: Backend funcionando
+-  **Modo Offline**: Usando dados locais
 
 ### Feedback de Autenticação
-- ✅ Login bem-sucedido: Mensagem de sucesso
-- ❌ Falha no login: Mensagem de erro clara
-- ⚠️ Backend offline: Aviso amigável
+-  Login bem-sucedido: Mensagem de sucesso
+-  Falha no login: Mensagem de erro clara
+-  Backend offline: Aviso amigável
 
 ---
 
-## 📚 Próximas Melhorias Sugeridas:
+##  Próximas Melhorias Sugeridas:
 
 - [ ] Cache de requisições
 - [ ] Sincronização offline → online
@@ -112,7 +112,7 @@ Veja `config.py` para personalizar:
 
 ---
 
-## 🐛 Troubleshooting:
+##  Troubleshooting:
 
 ### Erro: "Não foi possível conectar ao servidor"
 - **Causa**: Backend não está rodando
@@ -128,7 +128,7 @@ Veja `config.py` para personalizar:
 
 ---
 
-## 📞 Suporte:
+##  Suporte:
 
 - **Documentação completa**: Veja `INTEGRACAO.md`
 - **Início rápido**: Veja `QUICKSTART.md`
@@ -136,6 +136,6 @@ Veja `config.py` para personalizar:
 
 ---
 
-**Integração desenvolvida com ❤️ para o projeto EduMonitor**
+**Integração desenvolvida com  para o projeto EduMonitor**
 
-✨ Sistema 100% funcional em modo híbrido!
+ Sistema 100% funcional em modo híbrido!

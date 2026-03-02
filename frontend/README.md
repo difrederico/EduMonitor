@@ -1,36 +1,36 @@
-# 🧠 EduMonitor - Sistema Educacional Infantil Inteligente
+#  EduMonitor - Sistema Educacional Infantil Inteligente
 
-## 📖 Descrição
+##  Descrição
 
 EduMonitor é um aplicativo educacional interativo desenvolvido em Python com Streamlit, projetado para crianças de 7 a 9 anos. O sistema oferece atividades educativas em diferentes áreas do conhecimento, com acompanhamento de desempenho e relatórios personalizados.
 
-## ✨ Funcionalidades
+##  Funcionalidades
 
-### 🔐 Sistema de Login
+###  Sistema de Login
 - Autenticação de usuários
 - Perfis personalizados com avatar
 - Gerenciamento de preferências
 
-### 📊 Painel de Desempenho
+###  Painel de Desempenho
 - Visualização de métricas em tempo real
 - Gráficos interativos de evolução
 - Análise de consistência
 - Identificação de áreas fortes e fracas
 
-### 🎮 Atividades Educativas
+###  Atividades Educativas
 - **Matemática**: Operações básicas e sequências
 - **Português**: Ortografia, gramática e rimas
 - **Lógica**: Raciocínio e resolução de problemas
 - **Memória**: Exercícios de memorização
 - **Ciências**: Conhecimentos gerais sobre natureza
 
-### 📋 Relatórios e Recomendações
+###  Relatórios e Recomendações
 - Análise detalhada por tema
 - Recomendações personalizadas
 - Mapa de habilidades visual
 - Sugestões de melhoria
 
-## 🚀 Como Executar
+##  Como Executar
 
 ### Pré-requisitos
 
@@ -66,8 +66,8 @@ streamlit run app.py
 O aplicativo abrirá automaticamente no navegador em `http://localhost:8501`
 
 **Indicadores:**
-- 🟢 **API Conectada**: Usando backend Flask + MongoDB
-- 🟡 **Modo Offline**: Usando dados locais simulados
+-  **API Conectada**: Usando backend Flask + MongoDB
+-  **Modo Offline**: Usando dados locais simulados
 
 #### Opção 2: Apenas Frontend (Modo Local)
 
@@ -85,7 +85,7 @@ curl http://localhost:5001/api/status
 
 Ou acesse a documentação em: http://localhost:5001/docs
 
-## 👥 Contas de Teste
+##  Contas de Teste
 
 ### Backend (Banco MongoDB) - Recomendado
 
@@ -111,7 +111,7 @@ Ou acesse a documentação em: http://localhost:5001/docs
 - Usuário: `joao` | Senha: `456`
 - Usuário: `ana` | Senha: `789`
 
-## 📁 Estrutura do Projeto
+##  Estrutura do Projeto
 
 ```
 edumonitor/
@@ -137,17 +137,17 @@ edumonitor/
     └── icons/             # Ícones do sistema
 ```
 
-## 🎨 Design
+##  Design
 
 O EduMonitor utiliza uma paleta de cores vibrantes e amigáveis:
 
-- 🟣 Roxo (`#8B5CF6`)
-- 🌸 Rosa (`#EC4899`)
-- 🟡 Amarelo (`#FACC15`)
-- 🔵 Azul (`#3B82F6`)
-- 🟢 Verde (`#10B981`)
+-  Roxo (`#8B5CF6`)
+-  Rosa (`#EC4899`)
+-  Amarelo (`#FACC15`)
+-  Azul (`#3B82F6`)
+-  Verde (`#10B981`)
 
-## 📊 Análises Estatísticas
+##  Análises Estatísticas
 
 O sistema calcula automaticamente:
 
@@ -157,7 +157,7 @@ O sistema calcula automaticamente:
 - **Consistência**: Estabilidade nos resultados
 - **Evolução percentual**: Progresso ao longo do tempo
 
-## 🔄 Próximos Passos
+##  Próximos Passos
 
 - [ ] Integração com backend real (API)
 - [ ] Sistema de conquistas e badges
@@ -167,13 +167,13 @@ O sistema calcula automaticamente:
 - [ ] Gamificação avançada
 - [ ] Suporte a múltiplos idiomas
 
-## 📝 Licença
+##  Licença
 
 Projeto educacional desenvolvido para fins acadêmicos.
 
-## 👨‍💻 Desenvolvimento
+## ‍ Desenvolvimento
 
-Desenvolvido com ❤️ usando:
+Desenvolvido com  usando:
 - Python 3.x
 - Streamlit
 - Pandas
@@ -181,4 +181,4 @@ Desenvolvido com ❤️ usando:
 
 ---
 
-**EduMonitor** - Aprendendo com diversão! 🧠✨
+**EduMonitor** - Aprendendo com diversão! 
